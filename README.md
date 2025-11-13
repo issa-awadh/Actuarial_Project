@@ -1,5 +1,3 @@
-Here is a detailed, professional `README.md` template for your project. It is structured to guide a technical or business audience through your work, from the problem statement to the financial impact.
-
 ### **Actuarial Data Science Project: AI-Enhanced Life Insurance Underwriting**
 
 #### **1. Executive Summary**
